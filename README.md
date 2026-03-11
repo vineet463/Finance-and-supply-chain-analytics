@@ -19,10 +19,8 @@ She hired an SQL specialist to analyze the rental database and answer key busine
 
 Database Setup
 The full database creation script is available here:
-
-dataset/bike_rental_dataset.sql
+[Database Creation Script](dataset/bike_rental_database.sql)
 
 SQL Analysis Queries
 All SQL queries used in the analysis can be found here:
-
-queries/analysis_queries.sql
+[SQL Analysis Queries](queries/analysis_queries.sql)
